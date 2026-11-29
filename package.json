@@ -1,6 +1,6 @@
 {
   "name": "pf1-afflictioner",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Foundry VTT module for the Pathfinder 1e system that tracks poisons, diseases and curses.",
