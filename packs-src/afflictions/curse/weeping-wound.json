@@ -1,0 +1,41 @@
+{
+  "_id": "huqKmBgRcv3pXd0d",
+  "_key": "!items!huqKmBgRcv3pXd0d",
+  "name": "Weeping Wound",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Fortitude DC 14</p><p><strong>Effect</strong> The victim has a wound that cannot heal, effectively reducing her maximum hit points by an amount equal to her level or 5, whichever is more. Magical healing that would raise a victim’s hit points above this reduced maximum is wasted.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "140"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The victim has a wound that cannot heal, effectively reducing her maximum hit points by an amount equal to her level or 5, whichever is more. Magical healing that would raise a victim’s hit points above this reduced maximum is wasted.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

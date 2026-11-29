@@ -1,0 +1,41 @@
+{
+  "_id": "HmFbABZwaVmnA9FS",
+  "_key": "!items!HmFbABZwaVmnA9FS",
+  "name": "Tormenting Visions",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 15</p><p><strong>Effect</strong> The target is haunted by horrible phantasmal visions that distract him at critical moments. He takes a –4 penalty on concentration checks and on saving throws against effects that would impose any of the following conditions on him: confused, dazed, nauseated, shaken, sickened, or stunned. Once per day, when alone or confronted by something novel and strange, he must succeed at a Will save or take 1d3 points of Wisdom damage (or 1d6 points of sanity damage if using the sanity system).</p><p><strong>Cure</strong> The tormenting visions curse can be removed only by <i>remove curse</i> followed by <i>banishment</i>, each cast within 1 minute of each another.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "140"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The target is haunted by horrible phantasmal visions that distract him at critical moments. He takes a –4 penalty on concentration checks and on saving throws against effects that would impose any of the following conditions on him: @Condition[confused]{confused}, @Condition[dazed]{dazed}, @Condition[nauseated]{nauseated}, @Condition[shaken]{shaken}, @Condition[sickened]{sickened}, or @Condition[stunned]{stunned}. Once per day, when alone or confronted by something novel and strange, he must succeed at a Will save or take [[/r 1d3]] points of Wisdom damage (or [[/r 1d6]] points of sanity damage if using the sanity system).",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

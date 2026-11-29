@@ -1,0 +1,47 @@
+{
+  "_id": "Z7fCwPSZ15NGCN1B",
+  "_key": "!items!Z7fCwPSZ15NGCN1B",
+  "name": "Nerveblast",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 19</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1 Dex drain and shaken for 1 hour. The shaken condition progresses to more severe fear effects if the affected creature fails additional Fortitude saving throws against the poison. These more severe effects have the same duration as the initial shaken effect</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>This iridescent dust clings to weapons. On a hit, nerveblast immediately begins destroying nerves, blocking the signals between the brain and the rest of the body. The disconcerting effect causes many victims to flee in panic.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "25"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 19
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "1 Dex drain and @Condition[shaken;duration=1h]{shaken for 1 hour}. The @Condition[shaken]{shaken} condition progresses to more severe fear effects if the affected creature fails additional Fortitude saving throws against the poison. These more severe effects have the same duration as the initial @Condition[shaken]{shaken} effect",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

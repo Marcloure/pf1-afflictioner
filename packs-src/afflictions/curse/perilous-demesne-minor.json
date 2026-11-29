@@ -1,0 +1,41 @@
+{
+  "_id": "Ad6xCp194r7i1gUh",
+  "_key": "!items!Ad6xCp194r7i1gUh",
+  "name": "Perilous Demesne, Minor",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> regional curse; <strong>Save</strong> Will DC 13</p><p><strong>Effect</strong> Up to three hazards (see the Horror Environments section), each of CR 3 or less, imperil creatures in the area, though never with more than one hazard at a time. If a creature places this curse, it can choose the hazards. The hazards must be appropriate to the type of terrain (at the GM’s discretion). Any of the hazards that are rendered safe reset themselves and become dangerous again at each midnight.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "145"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "Up to three hazards (see the Horror Environments section), each of CR 3 or less, imperil creatures in the area, though never with more than one hazard at a time. If a creature places this curse, it can choose the hazards. The hazards must be appropriate to the type of terrain (at the GM’s discretion). Any of the hazards that are rendered safe reset themselves and become dangerous again at each midnight.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

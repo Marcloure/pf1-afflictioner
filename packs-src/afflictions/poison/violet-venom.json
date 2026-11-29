@@ -1,0 +1,51 @@
+{
+  "_id": "SSsJVGL1JlTOh6So",
+  "_key": "!items!SSsJVGL1JlTOh6So",
+  "name": "Violet venom",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 800 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 13</p><p><strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d2 Str and Con damage</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>The putrefying essence of a violet fungus must be harvested with great care from a living specimen and processed quickly before it loses potency. Numerous kinds of subterranean creatures harvest this toxin to help them in their hunts for food, and they coat their weapons in the poison to help defend their underground settlements.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1140",
+        "pages": "145"
+      },
+      {
+        "id": "PZO9456",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Str and Con damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

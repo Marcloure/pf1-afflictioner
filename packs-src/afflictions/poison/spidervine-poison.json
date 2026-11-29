@@ -1,0 +1,47 @@
+{
+  "_id": "D64KnftOK3dHjfGO",
+  "_key": "!items!D64KnftOK3dHjfGO",
+  "name": "Spidervine poison",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 15</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> paralysis; <strong>Secondary Effect</strong> 1d2 Con damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Heart of the Jungle",
+        "pages": "6"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[paralyzed]{paralysis}",
+          "secondary": "[[/r 1d2]] Con damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

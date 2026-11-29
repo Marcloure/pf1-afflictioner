@@ -1,0 +1,50 @@
+{
+  "_id": "L5L9x4G5UZarKBQ6",
+  "_key": "!items!L5L9x4G5UZarKBQ6",
+  "name": "Snap will",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 2,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> 5 minutes; <strong>Frequency</strong> 1/minute for 10 minutes</p><p><strong>Effect</strong> The subject experiences difficulty maintaining focus and self-control, and takes a -4 penalty on Will saves and Wisdom-based skill checks for 1 minute</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9459",
+        "pages": "9"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "5",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 10
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "The subject experiences difficulty maintaining focus and self-control, and takes a -4 penalty on Will saves and Wisdom-based skill checks for 1 minute",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

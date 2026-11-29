@@ -1,0 +1,50 @@
+{
+  "_id": "h5WWdziMrxgCgmvK",
+  "_key": "!items!h5WWdziMrxgCgmvK",
+  "name": "Leprosy",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact, inhaled, or injury; <strong>Fortitude Save</strong> DC 12 ((negates; DC 20 to avoid effects))</p><p><strong>Onset</strong> 2d4 weeks; <strong>Frequency</strong> 1/week</p><p><strong>Effect</strong> 1d2 Cha damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": {
+          "formula": "2d4",
+          "unit": "week"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "week",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Cha damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

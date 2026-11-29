@@ -1,0 +1,41 @@
+{
+  "_id": "SNQppcaJfG9j55mK",
+  "_key": "!items!SNQppcaJfG9j55mK",
+  "name": "Werewolf Lycanthropy",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse, injury; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> the next full moon</p><p><strong>Effect</strong> target transforms into a wolf under the GM’s control until the next morning</p><p><strong>Frequency</strong> on the night of every full moon or whenever the target is injured</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "target transforms into a wolf under the GM’s control until the next morning",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

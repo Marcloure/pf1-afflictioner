@@ -1,0 +1,50 @@
+{
+  "_id": "LJniTDeEBiLZEiaF",
+  "_key": "!items!LJniTDeEBiLZEiaF",
+  "name": "Blinding Sickness",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> ingested; <strong>Fortitude Save</strong> DC 16</p><p><strong>Onset</strong> 1d3 days; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Str damage, if more than 2 Str damage, target must make an additional Fort save or be permanently blinded</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": {
+          "formula": "1d3",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Str damage, if more than 2 Str damage, target must make an additional Fort save or be permanently @Condition[blind]{blinded}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

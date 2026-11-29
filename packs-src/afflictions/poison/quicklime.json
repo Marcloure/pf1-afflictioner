@@ -1,0 +1,47 @@
+{
+  "_id": "N7U8BAZ8KqK6itYq",
+  "_key": "!items!N7U8BAZ8KqK6itYq",
+  "name": "Quicklime",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> contact or inhaled; <strong>Save</strong> Fortitude DC 18</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d2 Con damage, blindness and nausea for 1d10 minutes</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>This caustic substance is a poisonous irritant, and reacts with water (including moisture in the eyes, nose, mouth, and lungs) to create heat.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9095",
+        "pages": "29"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Con damage, @Condition[blind]{blindness} and @Condition[nauseated;duration=(1d10)*10]{nausea for 1d10 minutes}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "VksUIhNQaVT6mM3A",
+  "_key": "!items!VksUIhNQaVT6mM3A",
+  "name": "Aconite root",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,800 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 25</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/round for 5 rounds</p><p><strong>Effect</strong> 1d3 Dex damage, 1 Con damage, and nauseated for 1 round</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Guide to the River Kingdoms",
+        "pages": "14"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 25
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 5
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Dex damage, 1 Con damage, and @Condition[nauseated;duration=1r]{nauseated for 1 round}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

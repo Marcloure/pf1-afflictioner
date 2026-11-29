@@ -1,0 +1,54 @@
+{
+  "_id": "GcB6MPnOKUxM8HoJ",
+  "_key": "!items!GcB6MPnOKUxM8HoJ",
+  "name": "Red Drip",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact (fungus); <strong>Fortitude Save</strong> DC 18</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Dex damage and 1d2 Cha damage</p><p><strong>Cure</strong> 2 consecutive saves or amputation of infected limb</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9273",
+        "pages": "63"
+      },
+      {
+        "title": "Heart of the Jungle",
+        "pages": "8"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Dex damage and [[/r 1d2]] Cha damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

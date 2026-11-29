@@ -1,0 +1,50 @@
+{
+  "_id": "9wa7SktZDBOu5rxS",
+  "_key": "!items!9wa7SktZDBOu5rxS",
+  "name": "Blue lily extract",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> contact or injested; <strong>Save</strong> Fortitude DC 14 (18 if injested)</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/hour for 6 hours</p><p><strong>Effect</strong> 1d4 Wisdom damage plus –4 penalty on Sense Motive checks and saving throws versus sleep effects for 1 hour</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>The people of Farnvale make use of the following rare toxin to help mask their condition and prepare visitors for transport to the bodythief.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9297",
+        "pages": "29"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "hour",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Wisdom damage plus –4 penalty on Sense Motive checks and saving throws versus sleep effects for 1 hour",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pf1-afflictioner",
+  "title": "PF1 Afflictioner",
+  "description": "Tracks poisons, diseases and curses for the Pathfinder 1e system: onset, recurring saves, cures by consecutive saves, and poison dose stacking.",
+  "authors": [
+    {
+      "name": "Marcloure",
+      "url": "https://github.com/Marcloure"
+    }
+  ],
+  "license": "MIT",
+  "version": "0.1.2",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system",
+        "compatibility": {
+          "minimum": "11",
+          "verified": "11.11"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "src/main.mjs"
+  ],
+  "styles": [
+    "styles/afflictioner.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "afflictions",
+      "label": "Afflictions",
+      "path": "packs/afflictions",
+      "type": "Item",
+      "system": "pf1",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/Marcloure/pf1-afflictioner",
+  "bugs": "https://github.com/Marcloure/pf1-afflictioner/issues",
+  "manifest": "https://github.com/Marcloure/pf1-afflictioner/releases/latest/download/module.json",
+  "download": "https://github.com/Marcloure/pf1-afflictioner/releases/download/v0.1.2/module.zip",
+  "readme": "https://github.com/Marcloure/pf1-afflictioner#readme"
+}

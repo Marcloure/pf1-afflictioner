@@ -1,0 +1,47 @@
+{
+  "_id": "i4bZDjTFYnm3g7kJ",
+  "_key": "!items!i4bZDjTFYnm3g7kJ",
+  "name": "Peasant's woe",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 15</p><p><strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Initial Effect</strong> -10 ft. to base speed for 1d6 minutes; <strong>Secondary Effect</strong> 1 Dex damage</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9450",
+        "pages": "27"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "-10 ft. to base speed for [[/r 1d6]] minutes",
+          "secondary": "1 Dex damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "Y20Iw4ghvRQBVNJJ",
+  "_key": "!items!Y20Iw4ghvRQBVNJJ",
+  "name": "Crypt Fever",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact or inhaled; <strong>Fortitude Save</strong> DC 22</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d6 Str damage, 1d6 Cha damage, and victim is exhausted</p><p><strong>Cure</strong> crypt fever can only be cured by successfully casting <i>remove curse</i> and <i>remove disease</i> within 1 minute of each other.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9530",
+        "pages": "13"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 22
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d6]] Str damage, [[/r 1d6]] Cha damage, and victim is @Condition[exhausted]{exhausted}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "FZ9RjbywcvG7lDfx",
+  "_key": "!items!FZ9RjbywcvG7lDfx",
+  "name": "Grinding joint paste",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 2,100 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 16</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d4 Dexterity damage</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This poisonous paste, made from dried cockatrice organs, causes extreme muscle stiffness and joint pain, with an unpleasant feeling of gravel grinding in the victim’s shoulders, hips, and knees. As long as a creature has any Dexterity damage from this poison, the creature finds it physically painful to make wide motions with its limbs. Whenever the creature attacks with a two-handed weapon or moves more than 10 feet in a round (other than via travel that doesn’t require movement, such as by wagon, or teleportation), it takes 2d6 points of damage.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Dexterity damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

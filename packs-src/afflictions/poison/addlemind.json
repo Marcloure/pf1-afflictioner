@@ -1,0 +1,50 @@
+{
+  "_id": "rR5Dhp0DmhYX6uNG",
+  "_key": "!items!rR5Dhp0DmhYX6uNG",
+  "name": "Addlemind",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 75 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 10 minutes</p><p><strong>Effect</strong> 1d2 Wisdom damage. As long as any Wisdom damage from this poison remains, the victim also takes a -5 penalty on all Knowledge and Perception checks</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9459",
+        "pages": "9"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 10
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Wisdom damage. As long as any Wisdom damage from this poison remains, the victim also takes a -5 penalty on all Knowledge and Perception checks",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

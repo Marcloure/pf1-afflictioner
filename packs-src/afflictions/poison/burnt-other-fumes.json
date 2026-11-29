@@ -1,0 +1,47 @@
+{
+  "_id": "wXFKFKZ8H2jvP8oz",
+  "_key": "!items!wXFKFKZ8H2jvP8oz",
+  "name": "Burnt Other Fumes",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 18</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> 1 Con drain; <strong>Secondary Effect</strong> 1d3 Con damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "558"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "1 Con drain",
+          "secondary": "[[/r 1d3]] Con damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

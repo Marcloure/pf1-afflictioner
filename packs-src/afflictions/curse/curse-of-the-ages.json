@@ -1,0 +1,45 @@
+{
+  "_id": "XWL8fBkaghrq6yQN",
+  "_key": "!items!XWL8fBkaghrq6yQN",
+  "name": "Curse of the Ages",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 17</p><p><strong>Effect</strong> age 1 year</p><p><strong>Frequency</strong> 1/day</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": null,
+        "effect": {
+          "initial": "age 1 year",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

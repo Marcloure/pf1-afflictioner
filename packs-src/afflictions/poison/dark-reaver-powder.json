@@ -1,0 +1,54 @@
+{
+  "_id": "528sjfhBiC5qaOwq",
+  "_key": "!items!528sjfhBiC5qaOwq",
+  "name": "Dark reaver powder",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 800 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d3 Con and 1 Str</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1123",
+        "pages": "111"
+      },
+      {
+        "id": "PZO1110",
+        "pages": "558"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Con and 1 Str",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

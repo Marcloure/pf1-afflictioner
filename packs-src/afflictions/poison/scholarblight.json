@@ -1,0 +1,47 @@
+{
+  "_id": "GZJtVfY9WEXYxHJY",
+  "_key": "!items!GZJtVfY9WEXYxHJY",
+  "name": "Scholarblight",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 15</p><p><strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d3 Int, see text</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Created by the Whispering Way to simultaneously protect and bind newcomers and servants who have handled dangerous writings, scholarblight has long since become a preferred poison for those who target arcane spellcasters for assassination. Scholarblight causes headaches and impairs a victim’s ability to form or recall memories through mild confusion and dysphoria. More drastically, victims who fail a saving throw against scholarblight lose their ability to read or write for 24 hours, as letters and symbols seem to twist, move, and reorient themselves. This prevents victims from using scrolls and spellbooks, but also protects an afflicted creature from any effect dependent on reading text, such as <i>explosive runes</i>.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9464",
+        "pages": "22"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Int, see text",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

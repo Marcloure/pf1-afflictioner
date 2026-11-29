@@ -1,0 +1,47 @@
+{
+  "_id": "oFyUWLHQAYsyC6R6",
+  "_key": "!items!oFyUWLHQAYsyC6R6",
+  "name": "Skinsap extract",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 16</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> staggered and confused (see above); <strong>Secondary Effect</strong> 1d2 Dexterity damage</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Harvested by some Mwangi tribes from the skin of colorful tree frogs, this potent poison is often used to coat arrows, darts, and other weapons. A creature that fails its save is distracted by persistent auditory hallucinations of dripping water and susurrous voices, gaining the staggered condition until it is cured or the poison has run its course. A creature that fails two consecutive saving throws against this effect is also confused until cured or the poison has run its course; this confusion is a mind-affecting effect.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[staggered]{staggered} and @Condition[confused]{confused} (see above)",
+          "secondary": "[[/r 1d2]] Dexterity damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

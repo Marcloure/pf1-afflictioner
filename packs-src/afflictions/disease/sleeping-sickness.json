@@ -1,0 +1,50 @@
+{
+  "_id": "fBAaP604GDliEv7s",
+  "_key": "!items!fBAaP604GDliEv7s",
+  "name": "Sleeping Sickness",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> injury; <strong>Fortitude Save</strong> DC 14</p><p><strong>Onset</strong> 1d2 days; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Wis damage and target is fatigued</p><p><strong>Cure</strong> 2 consecutive saves or arsenic (see text)</p><p>The best cure for this disease is dosing the patient with the poison arsenic (<i>Pathfinder RPG Core Rulebook</i> 558)—if the patient survives, there’s a cumulative 30% chance that the disease is immediately cured.</p>"
+    },
+    "sources": [
+      {
+        "title": "Heart of the Jungle",
+        "pages": "8"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": {
+          "formula": "1d2",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Wis damage and target is @Condition[fatigued]{fatigued}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

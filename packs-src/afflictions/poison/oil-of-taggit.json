@@ -1,0 +1,50 @@
+{
+  "_id": "JgRYEuY0pK8XS4wX",
+  "_key": "!items!JgRYEuY0pK8XS4wX",
+  "name": "Oil of taggit",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 90 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> 1 minute</p><p><strong>Effect</strong> unconscious 1d3 hours</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1123",
+        "pages": "111"
+      },
+      {
+        "id": "PZO1110",
+        "pages": "560"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": null,
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[unconscious;duration=(1d3)*600]{unconscious 1d3 hours}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "CkBCQmfDB1rI1g5X",
+  "_key": "!items!CkBCQmfDB1rI1g5X",
+  "name": "Ossivane",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 350 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 18</p><p><strong>Frequency</strong> 1/round for 6 rounds (see text)</p><p><strong>Effect</strong> 1d3 Dex</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>Ossivane mimics the petrification capability of cockatrices, but the toxin relies on the victim’s heart pumping hard to spread the poison throughout the body as it stiffens limbs and locks joints. After the initial save, the victim attempts an additional Fortitude save against the poison only during rounds in which she takes a move, standard, or full-round action.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "25"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Dex",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

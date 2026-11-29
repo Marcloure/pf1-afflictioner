@@ -1,0 +1,50 @@
+{
+  "_id": "7sCBQDkv8KKas3vr",
+  "_key": "!items!7sCBQDkv8KKas3vr",
+  "name": "Chelish deathapple",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 200 gp; <strong>Weight</strong> 1/2 lb.</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 23</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 2 minutes</p><p><strong>Initial Effect</strong> enter a deathlike trance for 1 minute; see below; <strong>Secondary Effect</strong> remain in this deathlike trance for 8 hours</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This poison is culled from specially bred thornapples, and is often administered on the skin of an apple itself. It is typically employed to fake the deaths of dissidents so their disappearances don’t attract attention. Creatures in the deathlike trance this poison causes are unconscious and can’t be woken by mundane means; a successful DC 25 Heal check is required to realize the victim is alive. The victim can be shaken from this trance with any magical healing (including lesser restoration, as appropriate).</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 23
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "enter a deathlike trance for 1 minute; see below",
+          "secondary": "remain in this deathlike trance for 8 hours"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

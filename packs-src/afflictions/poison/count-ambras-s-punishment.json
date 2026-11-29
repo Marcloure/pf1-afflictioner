@@ -1,0 +1,50 @@
+{
+  "_id": "oN7ZzdkJdWJAiOl4",
+  "_key": "!items!oN7ZzdkJdWJAiOl4",
+  "name": "Count Ambras's punishment",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 350 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 16</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> 1 Dex drain and nauseated for 1 minute; <strong>Secondary Effect</strong> 1d2 Dex drain and sickened for 1 minute</p><p><strong>Cure</strong> 1 save</p><h3>Alchemical Recipe</h3><p><strong>Recipe</strong> (70 dew of lunary + 35 realgar + 70 urea)/digestion; <strong>Craft</strong> DC 16</p><p><strong>Time</strong> 1 day; <strong>Tools</strong> heat source; <strong>Type</strong> poison</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9445",
+        "pages": "9"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "1 Dex drain and @Condition[nauseated;duration=1m]{nauseated for 1 minute}",
+          "secondary": "[[/r 1d2]] Dex drain and @Condition[sickened;duration=1m]{sickened for 1 minute}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

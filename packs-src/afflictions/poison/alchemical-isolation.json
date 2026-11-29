@@ -1,0 +1,47 @@
+{
+  "_id": "Elgo9MOKl8OBc8lC",
+  "_key": "!items!Elgo9MOKl8OBc8lC",
+  "name": "Alchemical isolation",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 175 gp; <strong>Weight</strong> 1 lb.</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 13</p><p><strong>Frequency</strong> 1/minute for 2 minutes</p><p><strong>Initial Effect</strong> deafened for 10 minutes; <strong>Secondary Effect</strong> blinded for 10 minutes</p><p><strong>Cure</strong> 1 save</p><h3>Alchemical Recipe</h3><p><strong>Recipe</strong> (150 brimstone + 20 dew of lunary + 80 spirit of wine)/fermentation; <strong>Craft</strong> DC 13</p><p><strong>Time</strong> 1 day; <strong>Tools</strong> heat source; <strong>Type</strong> poison</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9445",
+        "pages": "9"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[deaf;duration=10m]{deafened for 10 minutes}",
+          "secondary": "@Condition[blind;duration=10m]{blinded for 10 minutes}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

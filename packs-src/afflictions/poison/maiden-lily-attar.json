@@ -1,0 +1,47 @@
+{
+  "_id": "2rLCUMwxHCnmnCIs",
+  "_key": "!items!2rLCUMwxHCnmnCIs",
+  "name": "Maiden lily attar",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 13</p><p><strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Initial Effect</strong> unconscious for 1 minute; <strong>Secondary Effect</strong> unconscious for 1d4 hours</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9538",
+        "pages": "26"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[unconscious;duration=1m]{unconscious for 1 minute}",
+          "secondary": "@Condition[unconscious;duration=(1d4)*600]{unconscious for 1d4 hours}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "LYQF8K7oksnoqMe0",
+  "_key": "!items!LYQF8K7oksnoqMe0",
+  "name": "Blistercap spore poison",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,125 gp; <strong>Weight</strong> 1 lb.</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 20</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> 1d2 Dex drain, 1 Con drain; <strong>Secondary Effect</strong> sickened for 1 minute</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>Found primarily in the Darklands, this fungus takes its name from the bruise-colored puffballs capping its stem, which weep a toxic yellow fluid.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9456",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Dex drain, 1 Con drain",
+          "secondary": "@Condition[sickened;duration=1m]{sickened for 1 minute}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

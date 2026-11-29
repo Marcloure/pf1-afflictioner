@@ -1,0 +1,50 @@
+{
+  "_id": "iueFc0epmmegv5gE",
+  "_key": "!items!iueFc0epmmegv5gE",
+  "name": "Cyanide",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 4,000 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 20</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d4 Con damage, target must succeed at a second Fortitude save or 1 point of the Con damage is instead drain. Cyanide’s unique metal-extracting properties make it effective against elementals with the earth subtype, despite their natural immunity to other poisons.</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>This potent toxin is used by both drow and duergar to extract gold from ore and to eliminate political enemies. Cyanide poisoning usually manifests as bright red flushing of the skin, even more noticeable in pallid creatures like derros and duergar.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9479",
+        "pages": "31"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 20
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Con damage, target must succeed at a second Fortitude save or 1 point of the Con damage is instead drain. Cyanide’s unique metal-extracting properties make it effective against elementals with the earth subtype, despite their natural immunity to other poisons.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

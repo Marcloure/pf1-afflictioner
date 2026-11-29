@@ -1,0 +1,41 @@
+{
+  "_id": "IuvheTRvDyh9jLtf",
+  "_key": "!items!IuvheTRvDyh9jLtf",
+  "name": "Blasted Vitality",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Fortitude DC 19</p><p><strong>Effect</strong> The victim’s mind and body become unreliable, imposing a –4 penalty on all ability scores. Whenever the victim enters combat, he must succeed at a Fortitude save against the curse’s DC or become fatigued.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "138"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "fort",
+          "dc": 19
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The victim’s mind and body become unreliable, imposing a –4 penalty on all ability scores. Whenever the victim enters combat, he must succeed at a Fortitude save against the curse’s DC or become @Condition[fatigued]{fatigued}.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

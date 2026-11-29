@@ -1,0 +1,45 @@
+{
+  "_id": "9XMGia8dRMEqwjVC",
+  "_key": "!items!9XMGia8dRMEqwjVC",
+  "name": "Dragon Bile",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 26</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d3 Str damage</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "558"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 26
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d3]] Str damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

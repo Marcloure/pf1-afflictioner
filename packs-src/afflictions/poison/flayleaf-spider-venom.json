@@ -1,0 +1,41 @@
+{
+  "_id": "mzd2PrWEBT9d9ULT",
+  "_key": "!items!mzd2PrWEBT9d9ULT",
+  "name": "Flayleaf spider venom",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 100 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 11</p><p><strong>Initial Effect</strong> 1d3 Con; <strong>Secondary Effect</strong> 1d3 Con</p>"
+    },
+    "sources": [
+      {
+        "title": "Dark Markets - A Guide to Katapesh",
+        "pages": "40"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 11
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d3]] Con",
+          "secondary": "[[/r 1d3]] Con"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

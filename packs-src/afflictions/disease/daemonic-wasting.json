@@ -1,0 +1,50 @@
+{
+  "_id": "tMxPlLEYBz0RbO3i",
+  "_key": "!items!tMxPlLEYBz0RbO3i",
+  "name": "Daemonic Wasting",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact; <strong>Fortitude Save</strong> DC 23</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Con damage and 1d4 Cha damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9054",
+        "pages": "28"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 23
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Con damage and [[/r 1d4]] Cha damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "Fe5GdvYBYQFuSkaU",
+  "_key": "!items!Fe5GdvYBYQFuSkaU",
+  "name": "Kiss of barbatos",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 7,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact, ingested; <strong>Save</strong> Fortitude DC 23</p><p><strong>Onset</strong> 1d6 days; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> fatigued, 1d2 Str drain, and 1 Con drain</p><p><strong>Cure</strong> 3 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9248",
+        "pages": "45"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 23
+        },
+        "onset": {
+          "formula": "1d6",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 3
+        },
+        "effect": {
+          "initial": "@Condition[fatigued]{fatigued}, [[/r 1d2]] Str drain, and 1 Con drain",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

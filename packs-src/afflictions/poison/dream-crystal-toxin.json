@@ -1,0 +1,47 @@
+{
+  "_id": "XbcjMlr9Kbc6HLNc",
+  "_key": "!items!XbcjMlr9Kbc6HLNc",
+  "name": "Dream crystal toxin",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 2,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested or injury; <strong>Save</strong> Willpower DC 20</p><p><strong>Frequency</strong> 1/hour for 6 hours</p><p><strong>Effect</strong> 1d2 Int drain (a creature currently suffering the curse of bestial dreams transforms into an id mutant once its Intelligence is reduced by 6 points or reaches a score of 1, whichever comes first)</p><p><strong>Cure</strong> 3 consecutive saves</p><h3>Description</h3><p>This supernatural toxin exists either in powdered form or, if mixed with an alchemically prepared solution of blood and magical reagents, as a sticky paste. The primary ingredient is a dream crystal whose stored dreams have been corrupted by otherworldly powers into nightmarish energies—a single crystal yields 1 dose of toxin. On Golarion, only the few dream crystals that remain in the crashed <i>Lirgen’s Glory</i> can be used to create more of this toxin, but if the Emissary from Beyond establishes a domain in Dustpawn, it can create more dream crystals, given time. Dream crystal toxin introduced in significant quantities to a water supply dilutes the venom so that any who drink the water suffer a lesser version of its effects—see the curse of bestial dreams on page 4 for details. In any event, dream crystal toxin counts as both a poison and a curse for determining what can negate its effects. A creature must be immune to both poison and curses to be immune to dream crystal toxin.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9541",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "will",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "hour",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 3
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Int drain (a creature currently suffering the curse of bestial dreams transforms into an id mutant once its Intelligence is reduced by 6 points or reaches a score of 1, whichever comes first)",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

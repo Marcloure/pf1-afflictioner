@@ -1,0 +1,47 @@
+{
+  "_id": "2KjtoOb1Hf9ev6LH",
+  "_key": "!items!2KjtoOb1Hf9ev6LH",
+  "name": "Nights-eye dust",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 900 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 13</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> shaken; <strong>Secondary Effect</strong> blinded for 6 rounds</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>This fine powder is extracted from the wings of night’s-eye moths. Creatures inhaling this poison become shaken and experience slowly building pressure behind the eyes, leading to blindness that persists until the creature is cured or the poison has run its course. A creature immune to fear cannot be shaken by the poison’s initial effect and receives a +4 bonus on its saving throw against the poison’s secondary effect.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[shaken]{shaken}",
+          "secondary": "@Condition[blind;duration=6r]{blinded for 6 rounds}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

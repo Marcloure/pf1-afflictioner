@@ -1,0 +1,47 @@
+{
+  "_id": "GbmNiKb9ciIMt3QJ",
+  "_key": "!items!GbmNiKb9ciIMt3QJ",
+  "name": "Vessel between",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 750 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 20</p><p><strong>Onset</strong> sickened; <strong>Frequency</strong> 1/minute for 4 minutes</p><p><strong>Effect</strong> 1d2 Constitution and Wisdom damage</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>Daggermark assassins speak of this poison as if it were a companion helping them bear their victims along the road from life to death</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Constitution and Wisdom damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "eanmmgsGZXHCR7To",
+  "_key": "!items!eanmmgsGZXHCR7To",
+  "name": "Might blight",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 60 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 13</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Effect</strong> 1 Str damage</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>The ratfolk of Diguo-Dashu, the “Empire of the Rats,” developed this poison to help their soldiers in overtaking foes. The poison produces lactic acids that slowly degrade the target’s muscles, though for full efficacy, an exceptionally high dosage, repeated application, or a particularly feeble opponent is required.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9489",
+        "pages": "11"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "1 Str damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

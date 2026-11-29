@@ -1,0 +1,45 @@
+{
+  "_id": "joX0o2ZUzMkAQmpG",
+  "_key": "!items!joX0o2ZUzMkAQmpG",
+  "name": "Unluck",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 20</p><p><strong>Effect</strong> target must reroll any roll decided by the GM and take the worse result</p><p><strong>Frequency</strong> 1/hour</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "hour",
+          "limit": null
+        },
+        "cure": null,
+        "effect": {
+          "initial": "target must reroll any roll decided by the GM and take the worse result",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

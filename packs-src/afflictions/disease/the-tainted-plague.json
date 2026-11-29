@@ -1,0 +1,50 @@
+{
+  "_id": "VZ9ZIGnAs53PFZVA",
+  "_key": "!items!VZ9ZIGnAs53PFZVA",
+  "name": "The Tainted Plague",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact; <strong>Fortitude Save</strong> DC 15 (see description)</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d6 Con and 1d6 Wis</p><p><strong>Cure</strong> 2 consecutive saves</p><p>Even in the absence of ravening abyssal hordes, the Worldwound causes a supernatural disease called the tainted plague. Those exposed to the Worldwound or creatures native to it (including creatures already suffering ability damage from the disease) must make a DC 15 Fortitude save once per day or become infected. Those reduced to 0 Wisdom are driven mad by the mind-bending horrors they have witnessed. Those reduced to 0 Constitution perish, their bodies rotting from the inside out and dissolving within 24 hours into primordial chaos matter.</p><p>Creatures that do not need to breathe gain a +2 bonus on saves made to resist the tainted plague, but any creature eating or drinking anything from within the Worldwound must save immediately at a suffers a –5 penalty unless <i>purify food and drink</i> is first used.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1111",
+        "pages": "149"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d6]] Con and [[/r 1d6]] Wis",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

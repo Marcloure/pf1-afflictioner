@@ -1,0 +1,47 @@
+{
+  "_id": "ZEeYZlBl4S1uEy14",
+  "_key": "!items!ZEeYZlBl4S1uEy14",
+  "name": "Rainbow jellyfish toxin",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact, injury; <strong>Save</strong> Fortitude DC 14</p><p><strong>Frequency</strong> 1/round for 2 rounds</p><p><strong>Initial Effect</strong> staggered for 1d6 rounds; <strong>Secondary Effect</strong> paralyzed for 1d6 minutes</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9232",
+        "pages": "53"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[staggered;duration=1d6]{staggered for 1d6 rounds}",
+          "secondary": "@Condition[paralyzed;duration=(1d6)*10]{paralyzed for 1d6 minutes}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

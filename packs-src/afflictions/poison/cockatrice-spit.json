@@ -1,0 +1,47 @@
+{
+  "_id": "E2hnmwik5cluijTc",
+  "_key": "!items!E2hnmwik5cluijTc",
+  "name": "Cockatrice spit",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,000 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact, injury, ingested; <strong>Save</strong> Fortitude DC 12</p><p><strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Effect</strong> 1d2 Dex damage (a creature who takes Dexterity damage equal to its Dexterity score from this poison becomes petrified; each day, a petrified victim can attempt a new DC 12 Fortitude save to recover from the venom and become unpetrified with an amount of Dexterity damage equal to 1 point less than its Dexterity score)</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9232",
+        "pages": "53"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Dex damage (a creature who takes Dexterity damage equal to its Dexterity score from this poison becomes @Condition[petrified]{petrified}; each day, a @Condition[petrified]{petrified} victim can attempt a new DC 12 Fortitude save to recover from the venom and become unpetrified with an amount of Dexterity damage equal to 1 point less than its Dexterity score)",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

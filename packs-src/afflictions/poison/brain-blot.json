@@ -1,0 +1,50 @@
+{
+  "_id": "QEcuQWynEpKok6Eu",
+  "_key": "!items!QEcuQWynEpKok6Eu",
+  "name": "Brain blot",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 800 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 13</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> -5 on concentration checks for 1 hour; <strong>Secondary Effect</strong> 1 Int damage</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9450",
+        "pages": "27"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "-5 on concentration checks for 1 hour",
+          "secondary": "1 Int damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

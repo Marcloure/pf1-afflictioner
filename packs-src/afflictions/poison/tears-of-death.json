@@ -1,0 +1,48 @@
+{
+  "_id": "7Lj3jUQFPMUHPVxx",
+  "_key": "!items!7Lj3jUQFPMUHPVxx",
+  "name": "Tears of Death",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 22</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d6 Con damage and paralyzed</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "560"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 22
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d6]] Con damage and @Condition[paralyzed]{paralyzed}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

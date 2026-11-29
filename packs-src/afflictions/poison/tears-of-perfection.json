@@ -1,0 +1,50 @@
+{
+  "_id": "0r0EFyDpfZ63P7Qs",
+  "_key": "!items!0r0EFyDpfZ63P7Qs",
+  "name": "Tears of perfection",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 600 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Initial Effect</strong> 1d2 Wis damage and blindness for 1 round; <strong>Secondary Effect</strong> blindness for 24 hours</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "title": "Faction Guide",
+        "pages": "55"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Wis damage and @Condition[blind;duration=1r]{blindness for 1 round}",
+          "secondary": "@Condition[blind;duration=24h]{blindness for 24 hours}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

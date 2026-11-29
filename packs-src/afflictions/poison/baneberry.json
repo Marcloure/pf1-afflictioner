@@ -1,0 +1,50 @@
+{
+  "_id": "YYBtopKcPcKFSUaF",
+  "_key": "!items!YYBtopKcPcKFSUaF",
+  "name": "Baneberry",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 90 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested or injury; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> 1 round (injury), 30 minutes (ingested); <strong>Frequency</strong> 1/minute for 5 minutes</p><p><strong>Effect</strong> 1d3 Strength damage, 1 Con damage, paralyzed for 1d3 rounds</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Guide to the River Kingdoms",
+        "pages": "14"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 5
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Strength damage, 1 Con damage, @Condition[paralyzed;duration=1d3]{paralyzed for 1d3 rounds}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

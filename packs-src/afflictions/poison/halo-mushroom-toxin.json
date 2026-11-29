@@ -1,0 +1,50 @@
+{
+  "_id": "nuNBwmgB4M3RSuUH",
+  "_key": "!items!nuNBwmgB4M3RSuUH",
+  "name": "Halo mushroom toxin",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> distraction (see above); <strong>Secondary Effect</strong> 1d4 Wisdom damage</p><p><strong>Cure</strong> 2 consectutive saves</p><h3>Description</h3><p>Extracted from mushrooms that grow commonly in caves and forests, this toxin is occasionally used as a recreational drug despite its dangerous side effects. A creature that fails its initial saving throws sees displaced auras of color and light around other creatures and objects. The creature treats all targets as if they had concealment, suffering a 20% miss chance on all attack rolls until the creature is cured or the poison has run its course.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "distraction (see above)",
+          "secondary": "[[/r 1d4]] Wisdom damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

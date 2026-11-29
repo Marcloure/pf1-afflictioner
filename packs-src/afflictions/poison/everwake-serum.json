@@ -1,0 +1,47 @@
+{
+  "_id": "bKkQntOK6KgOS6FL",
+  "_key": "!items!bKkQntOK6KgOS6FL",
+  "name": "Everwake serum",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 2,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 16</p><p><strong>Frequency</strong> 1/day for 5 days</p><p><strong>Effect</strong> cannot voluntarily rest or sleep (spells such as <i>sleep</i> still function as normal), preventing spellcasters who need to rest to regain or prepare spells from doing so</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9450",
+        "pages": "27"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": 5
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "cannot voluntarily rest or sleep (spells such as sleep still function as normal), preventing spellcasters who need to rest to regain or prepare spells from doing so",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

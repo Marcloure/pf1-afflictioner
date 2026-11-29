@@ -1,0 +1,50 @@
+{
+  "_id": "XQ5Jp92BJEeGqsLf",
+  "_key": "!items!XQ5Jp92BJEeGqsLf",
+  "name": "Thornapple",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 90 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 11</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1 Int damage, 1 Wis damage, 1 Con damage, and blind for 1 minute</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Guide to the River Kingdoms",
+        "pages": "14"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 11
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "1 Int damage, 1 Wis damage, 1 Con damage, and @Condition[blind;duration=1m]{blind for 1 minute}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

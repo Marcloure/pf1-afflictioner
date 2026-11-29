@@ -1,0 +1,50 @@
+{
+  "_id": "stqInYHItXpMLvz9",
+  "_key": "!items!stqInYHItXpMLvz9",
+  "name": "Glacier Plague",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> contact or injury; <strong>Fortitude Save</strong> DC 15</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d6 points of Dex damage and target is exhausted, its speed is reduced by half, and it is unable to speak</p><p><strong>Cure</strong> 2 consecutive saves</p><p>Known to take root in places long buried by supernatural cold, this affliction infects ruins and deep forests throughout Irrisen. It slowly freezes creatures from the inside out without dealing cold damage, so sufferers simply feel the weariness and fatigue of exerting themselves in a cold environment. The aff liction reduces an affected creature’s range of movement and acts in many ways like very gradual petrification. A sufferer is unable to speak, is severely slowed, and takes Dexterity damage; if the victim’s Dexterity score drops below 5, it is unable to move at all. Creatures suffering from this plague don’t die from it, but it often strands them out in the cold where they die from exposure.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9253",
+        "pages": "48"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d6]] points of Dex damage and target is @Condition[exhausted]{exhausted}, its speed is reduced by half, and it is unable to speak",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "XX51vOWoxuEFwhFz",
+  "_key": "!items!XX51vOWoxuEFwhFz",
+  "name": "Leng's tears",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/10 minutes for 1 hour</p><p><strong>Effect</strong> 1d2 Wisdom damage and paralyzed for 10 minutes</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Made from the distilled tears and sweat of denizens of Leng (<i>Pathfinder RPG Bestiary 2</i> 82), this substance causes hallucinations and temporary paralysis. A creature that fails its initial saving throw is paralyzed and experiences terrifying hallucinations of wandering through an icy, windswept waste. The creature’s paralysis ends if it is cured or once the poison runs its course, though memories of the vivid hallucinations may haunt it for some time.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 10,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Wisdom damage and @Condition[paralyzed;duration=10m]{paralyzed for 10 minutes}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

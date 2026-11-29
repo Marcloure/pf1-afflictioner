@@ -1,0 +1,47 @@
+{
+  "_id": "czHDyupP29H6q6f3",
+  "_key": "!items!czHDyupP29H6q6f3",
+  "name": "Gelidburn oil",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 75 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 12</p><p><strong>Frequency</strong> 1 round for 4 rounds</p><p><strong>Effect</strong> 1d3 fire, 1d3 cold, and staggered 1 round</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This greasy pale-blue liquid delivers a shocking sensation that is both freezing cold and searing hot. Gelidburn oil is popular among pickpockets looking to stab, snatch, and run.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "24"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] fire, [[/r 1d3]] cold, and @Condition[staggered;duration=1r]{staggered 1 round}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

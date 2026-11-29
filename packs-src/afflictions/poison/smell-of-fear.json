@@ -1,0 +1,47 @@
+{
+  "_id": "GanjnDOY167evka0",
+  "_key": "!items!GanjnDOY167evka0",
+  "name": "Smell of fear",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 600 gp; <strong>Weight</strong> 1/2 lb.</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 17</p><p><strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1d2 Wis damage, and if the victim would become shaken during the next 1 minute, she becomes frightened instead</p><p><strong>Cure</strong> 2 saves</p><h3>Alchemical Recipe</h3><p><strong>Recipe</strong> (170 quicksilver + 170 realgar)/fermentation; <strong>Craft</strong> DC 17</p><p><strong>Time</strong> 1 day; <strong>Tools</strong> heat source; <strong>Type</strong> poison</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9445",
+        "pages": "7"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Wis damage, and if the victim would become @Condition[shaken]{shaken} during the next 1 minute, she becomes @Condition[frightened]{frightened} instead",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "mCGyC41RILl9Akdf",
+  "_key": "!items!mCGyC41RILl9Akdf",
+  "name": "Bloodroot",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 100 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 12</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Effect</strong> 1 Con and 1 Wis and confusion 1 round</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1123",
+        "pages": "111"
+      },
+      {
+        "id": "PZO1110",
+        "pages": "558"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "1 Con and 1 Wis and @Condition[confused;duration=1r]{confusion 1 round}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

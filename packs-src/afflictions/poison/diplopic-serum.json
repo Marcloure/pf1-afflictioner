@@ -1,0 +1,47 @@
+{
+  "_id": "6fGdc4j6yRSAVYCw",
+  "_key": "!items!6fGdc4j6yRSAVYCw",
+  "name": "Diplopic serum",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 250 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 15</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d2 Wis damage. Additionally, the creature has double vision, imposing a 50% miss chance on its attacks against all opponents. Blind creatures are unaffected by this additional effect</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Pei Zin herbalists accidentally created diplopic serum while attempting to devise a treatment for cataracts. Derived from dew of lunary, this aromatic pink serum temporarily affects a creature’s vision systems, in addition to temporarily impairing its mental faculties.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "24"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Wis damage. Additionally, the creature has double vision, imposing a 50% miss chance on its attacks against all opponents. @Condition[blind]{Blind} creatures are unaffected by this additional effect",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

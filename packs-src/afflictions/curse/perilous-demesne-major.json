@@ -1,0 +1,41 @@
+{
+  "_id": "O3nH3TVfDqUbVn2X",
+  "_key": "!items!O3nH3TVfDqUbVn2X",
+  "name": "Perilous Demesne, Major",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> regional curse; <strong>Save</strong> Will DC 16</p><p><strong>Effect</strong> As per minor perilous demesne, except this can involve up to four hazards, each of CR 6 or less, imperil creatures in the area. If any hazards are encountered together, the encounter’s effective CR from hazards must be no more than 7 (for instance, two CR 5 hazards could be encountered together).</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "145"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 16
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "As per minor perilous demesne, except this can involve up to four hazards, each of CR 6 or less, imperil creatures in the area. If any hazards are encountered together, the encounter’s effective CR from hazards must be no more than 7 (for instance, two CR 5 hazards could be encountered together).",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

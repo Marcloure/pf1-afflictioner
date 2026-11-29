@@ -1,0 +1,41 @@
+{
+  "_id": "7LQQmWRxU62aip3Y",
+  "_key": "!items!7LQQmWRxU62aip3Y",
+  "name": "Haunting, Major",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 17</p><p><strong>Effect</strong> The victim is haunted by a ghost as described in minor haunting.</p><p><strong>Cure</strong> Unlike a minor haunting, a major haunting can be ended only by putting the ghost to rest, though casting <i>remove curse</i> directly after the ghost is destroyed prevents it from reviving for 2d4 days.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "138"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The victim is haunted by a ghost as described in minor haunting.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

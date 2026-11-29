@@ -1,0 +1,41 @@
+{
+  "_id": "7fHuVk6waKyOlBKu",
+  "_key": "!items!7fHuVk6waKyOlBKu",
+  "name": "Dhabba spittle",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 50 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 12</p><p><strong>Initial Effect</strong> 1d6 acid damage and nauseated; <strong>Secondary Effect</strong> 1d4 Dex</p>"
+    },
+    "sources": [
+      {
+        "title": "Dark Markets - A Guide to Katapesh",
+        "pages": "40"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d6]] acid damage and @Condition[nauseated]{nauseated}",
+          "secondary": "[[/r 1d4]] Dex"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

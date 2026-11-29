@@ -1,0 +1,47 @@
+{
+  "_id": "IcLSUsPxhK1CIRsx",
+  "_key": "!items!IcLSUsPxhK1CIRsx",
+  "name": "Bloodwine",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 100 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 25</p><p><strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> sickened for 1d4 hours; <strong>Secondary Effect</strong> 1d3 Wis damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9041",
+        "pages": "42"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 25
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[sickened;duration=(1d4)*600]{sickened for 1d4 hours}",
+          "secondary": "[[/r 1d3]] Wis damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

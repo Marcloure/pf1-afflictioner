@@ -1,0 +1,50 @@
+{
+  "_id": "qlCdfk6GA5Ef0dSB",
+  "_key": "!items!qlCdfk6GA5Ef0dSB",
+  "name": "Firegut",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> injury or inhaled; <strong>Fortitude Save</strong> DC 17</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> target is staggered</p><p><strong>Cure</strong> 3 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Heart of the Jungle",
+        "pages": "7"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 3
+        },
+        "effect": {
+          "initial": "target is @Condition[staggered]{staggered}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

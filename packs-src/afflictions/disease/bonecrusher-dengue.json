@@ -1,0 +1,50 @@
+{
+  "_id": "AECpswydiQu9XHOj",
+  "_key": "!items!AECpswydiQu9XHOj",
+  "name": "Bonecrusher (Dengue)",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> injury; <strong>Fortitude Save</strong> DC 12</p><p><strong>Onset</strong> 1 week; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Dex damage</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Heart of the Jungle",
+        "pages": "6"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "week"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Dex damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

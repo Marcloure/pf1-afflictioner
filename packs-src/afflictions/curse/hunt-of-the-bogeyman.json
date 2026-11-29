@@ -1,0 +1,41 @@
+{
+  "_id": "3oEIivsm1XcGFR6g",
+  "_key": "!items!3oEIivsm1XcGFR6g",
+  "name": "Hunt of the Bogeyman",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 19</p><p><strong>Effect</strong> The victim is hunted by a bogeyman. Once per day, the victim must attempt a Will save against the curse. If he succeeds, he takes a cumulative –1 penalty on future saving throws against the curse. If he fails, a bogeyman is called within 1 mile and begins stalking him over the course of 2d12 hours, attempting to kill him when he appears to be most vulnerable. When combat begins with the bogeyman, the victim automatically becomes shaken for 1 minute. The curse revives the slain bogeyman to hunt the victim again the next time he fails the saving throw against this curse.</p><p><strong>Cure</strong> Only a <i>limited wish</i>, <i>miracle</i>, or <i>wish</i> can free the hunted.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "139"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 19
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The victim is hunted by a bogeyman. Once per day, the victim must attempt a Will save against the curse. If he succeeds, he takes a cumulative –1 penalty on future saving throws against the curse. If he fails, a bogeyman is called within 1 mile and begins stalking him over the course of [[/r 2d12]] hours, attempting to kill him when he appears to be most vulnerable. When combat begins with the bogeyman, the victim automatically becomes @Condition[shaken;duration=1m]{shaken for 1 minute}. The curse revives the slain bogeyman to hunt the victim again the next time he fails the saving throw against this curse.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

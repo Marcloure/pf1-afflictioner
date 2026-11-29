@@ -1,0 +1,50 @@
+{
+  "_id": "yk5186JEAuYaKr9z",
+  "_key": "!items!yk5186JEAuYaKr9z",
+  "name": "Fiddleback venom",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury, ingested; <strong>Save</strong> Fortitude DC 13</p><p><strong>Onset</strong> 1 minute; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> nauseated 1d4 rounds; <strong>Secondary Effect</strong> 1d3 Str damage and 1d4 Con damage</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9232",
+        "pages": "53"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[nauseated;duration=1d4]{nauseated 1d4 rounds}",
+          "secondary": "[[/r 1d3]] Str damage and [[/r 1d4]] Con damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "AxWqM9Q218DFSZjl",
+  "_key": "!items!AxWqM9Q218DFSZjl",
+  "name": "Rainbow scarab shell",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 150 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 14</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Effect</strong> 1d4 Strength damage and suffocation (see above)</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This iridescent toxin is made from the crushed shells of a rare type of Osirian beetle. A creature reduced to 0 Strength by the poison asphyxiates and immediately begins suffocating. Creatures that do not breathe are immune to this suffocation, but not the Strength damage.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9481",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Strength damage and suffocation (see above)",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "ZSaCzVCTqnQGsBqW",
+  "_key": "!items!ZSaCzVCTqnQGsBqW",
+  "name": "Pupil's friend",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 30 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 10</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 15 minutes</p><p><strong>Effect</strong> sickened for 1 minute; if the target is affected by a second dose while already under the effects of this poison, the victim is instead nauseated for 1 minute</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This mostly benign, malodorous mold induces temporary illness with no lasting effect, and it can be detected in food or drink with a DC 15 Perception check, unless the food is particularly pungent, in which case the Perception DC increases by up to 5. Named for students wishing to convincingly feign illness, anyone can easily cultivate this mold in dark, moist spaces.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "25"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 10
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 15
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[sickened;duration=1m]{sickened for 1 minute}; if the target is affected by a second dose while already under the effects of this poison, the victim is instead @Condition[nauseated;duration=1m]{nauseated for 1 minute}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,56 @@
+/* Collapsible header, styled like the other sections of the buff sheet's Details tab */
+.pf1 .pf1-afflictioner-config .pfa-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pf1 .pf1-afflictioner-config .pfa-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
+  height: auto;
+  margin: 0;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pf1 .pf1-afflictioner-config.collapsed .pfa-header {
+  border-bottom: none;
+}
+
+.pf1 .pf1-afflictioner-config.collapsed .pfa-body {
+  display: none;
+}
+
+/* Fields line up on the left edge of the field column; short inputs share one width */
+.pf1 .pf1-afflictioner-config .form-group .form-fields {
+  justify-content: flex-start;
+}
+
+.pf1 .pf1-afflictioner-config .form-group .form-fields > select {
+  flex: 1;
+}
+
+.pf1 .pf1-afflictioner-config .form-group .form-fields > input.pfa-short {
+  flex: 0 0 5em;
+  width: 5em;
+  text-align: center;
+}
+
+.pf1 .pf1-afflictioner-config .pfa-unit {
+  align-self: center;
+  white-space: nowrap;
+}
+
+.pf1 .pf1-afflictioner-config textarea {
+  min-height: 3.5em;
+  resize: vertical;
+}

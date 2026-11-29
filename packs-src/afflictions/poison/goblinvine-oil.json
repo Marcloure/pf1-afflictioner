@@ -1,0 +1,46 @@
+{
+  "_id": "FCnZD3xMRQEQ3Q5G",
+  "_key": "!items!FCnZD3xMRQEQ3Q5G",
+  "name": "Goblinvine oil",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 125 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 10</p><p><strong>Onset</strong> 1 round</p><p><strong>Effect</strong> sickened</p><p><strong>Cure</strong> 2 consecutive saves or 1 minute spent washing the affected area</p><h3>Description</h3><p>Extracted from the mashed leaves of the pernicious goblinvine, this irritant is favored by goblins and tricksters alike.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9456",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 10
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": null,
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[sickened]{sickened}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

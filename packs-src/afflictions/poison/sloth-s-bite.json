@@ -1,0 +1,47 @@
+{
+  "_id": "6xBSyexjNhFseHye",
+  "_key": "!items!6xBSyexjNhFseHye",
+  "name": "Sloth's bite",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 300 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 18</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> This poison causes the affected creature to be sluggish and slow to react. The target takes 1d2 points of Dexterity damage and is flat-footed until the beginning of her next turn</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9484",
+        "pages": "29"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "This poison causes the affected creature to be sluggish and slow to react. The target takes [[/r 1d2]] points of Dexterity damage and is flat-footed until the beginning of her next turn",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "hxGoXvbpkXj3Tyz5",
+  "_key": "!items!hxGoXvbpkXj3Tyz5",
+  "name": "Mage bane",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 20</p><p><strong>Initial Effect</strong> +10 to all Concentration checks for 1 hour; <strong>Secondary Effect</strong> +10 to all Concentration checks for 1 hour</p>"
+    },
+    "sources": [
+      {
+        "title": "Dark Markets - A Guide to Katapesh",
+        "pages": "40"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "+10 to all Concentration checks for 1 hour",
+          "secondary": "+10 to all Concentration checks for 1 hour"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

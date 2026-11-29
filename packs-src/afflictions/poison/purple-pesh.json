@@ -1,0 +1,41 @@
+{
+  "_id": "b8o82WIMF4grnLQ8",
+  "_key": "!items!b8o82WIMF4grnLQ8",
+  "name": "Purple pesh",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 200 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 18</p><p><strong>Initial Effect</strong> 1d2 Con and Str; <strong>Secondary Effect</strong> unconscious for 1 hour</p>"
+    },
+    "sources": [
+      {
+        "title": "Dark Markets - A Guide to Katapesh",
+        "pages": "40"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d2]] Con and Str",
+          "secondary": "@Condition[unconscious;duration=1h]{unconscious for 1 hour}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

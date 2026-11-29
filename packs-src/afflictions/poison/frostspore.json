@@ -1,0 +1,47 @@
+{
+  "_id": "U0oYpBhZqMhUV64T",
+  "_key": "!items!U0oYpBhZqMhUV64T",
+  "name": "Frostspore",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 100 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested or injury; <strong>Save</strong> Fortitude DC 13</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d6 cold damage plus staggered for 1 round</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9061",
+        "pages": "64"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d6]] cold damage plus @Condition[staggered;duration=1r]{staggered for 1 round}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

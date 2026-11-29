@@ -1,0 +1,50 @@
+{
+  "_id": "Gwj675yStZVexgf3",
+  "_key": "!items!Gwj675yStZVexgf3",
+  "name": "Calotropis",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 120 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 14</p><p><strong>Onset</strong> 1 hour; <strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Effect</strong> 1 Wis damage and 1d3 Dex damage</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "title": "Guide to the River Kingdoms",
+        "pages": "14"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "hour"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "1 Wis damage and [[/r 1d3]] Dex damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

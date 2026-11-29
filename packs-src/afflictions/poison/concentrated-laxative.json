@@ -1,0 +1,50 @@
+{
+  "_id": "At5ohxcGZRvnoP8z",
+  "_key": "!items!At5ohxcGZRvnoP8z",
+  "name": "Concentrated laxative",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 75 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 12</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 2 minutes</p><p><strong>Effect</strong> This mixture gained popularity—and notoriety—when Calistrians used it for elaborate pranks, but now tricksters of all stripes use the colonic concoction for any number of reasons, such as to incommode a nosy interlocutor. After the first failed saving throw, the target is sickened for 1 minute, and after a second failure, the target is nauseated for 1 minute</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9484",
+        "pages": "28"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 12
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "This mixture gained popularity—and notoriety—when Calistrians used it for elaborate pranks, but now tricksters of all stripes use the colonic concoction for any number of reasons, such as to incommode a nosy interlocutor. After the first failed saving throw, the target is @Condition[sickened;duration=1m]{sickened for 1 minute}, and after a second failure, the target is @Condition[nauseated;duration=1m]{nauseated for 1 minute}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

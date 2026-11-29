@@ -1,0 +1,36 @@
+{
+  "PF1Afflictioner": {
+    "Kind": {
+      "poison": "Poison",
+      "disease": "Disease",
+      "curse": "Curse"
+    },
+    "Phase": {
+      "onset": "Onset",
+      "active": "Active",
+      "cured": "Cured",
+      "expired": "Ran its course"
+    },
+    "Sheet": {
+      "Title": "Affliction",
+      "Kind": "Type",
+      "NotAffliction": "Not an affliction",
+      "Save": "Saving Throw",
+      "Onset": "Onset",
+      "Unit": "Unit",
+      "Frequency": "Frequency",
+      "OneShot": "None",
+      "Limit": "Max Duration",
+      "Cure": "Consecutive Saves to Cure",
+      "InitialEffect": "Effect",
+      "SecondaryEffect": "Secondary Effect"
+    },
+    "Unit": {
+      "round": "Rounds",
+      "minute": "Minutes",
+      "hour": "Hours",
+      "day": "Days",
+      "week": "Weeks"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "ZGBcQyoTx8dO8mRN",
+  "_key": "!items!ZGBcQyoTx8dO8mRN",
+  "name": "Black whinnis",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 200 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 14</p><p><strong>Frequency</strong> 1/round for 2 rounds</p><p><strong>Initial Effect</strong> 1 Con damage; <strong>Secondary Effect</strong> nausea for 1d4 rounds</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Black whinnis is a poison made from the same red creeper vine that produces the better-known blue whinnis poison, but the distilled sap from the blue whinnis thorns is further refined using a slightly more volatile process.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO90105",
+        "pages": "18"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "1 Con damage",
+          "secondary": "@Condition[nauseated;duration=1d4]{nausea for 1d4 rounds}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

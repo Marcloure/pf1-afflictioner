@@ -1,0 +1,83 @@
+<div class="{{cssClass}}{{#unless expanded}} collapsed{{/unless}}">
+  <h3 class="form-header pfa-header">
+    <span>{{localize "PF1Afflictioner.Sheet.Title"}}</span>
+    <button type="button" class="pfa-toggle" data-pfa-toggle aria-label="{{localize "PF1Afflictioner.Sheet.Title"}}" aria-expanded="{{#if expanded}}true{{else}}false{{/if}}">
+      <i class="fa-solid {{#if expanded}}fa-chevron-down{{else}}fa-chevron-right{{/if}}" inert></i>
+    </button>
+  </h3>
+
+  <div class="pfa-body">
+    {{! Kind; blank means the buff is not an affliction }}
+    <div class="form-group">
+      <label for="{{appId}}-pfa-kind">{{localize "PF1Afflictioner.Sheet.Kind"}}</label>
+      <div class="form-fields">
+        <select id="{{appId}}-pfa-kind" name="{{path}}.kind" {{disabled disabled}}>
+          {{selectOptions choices.kinds selected=def.kind blank=(localize "PF1Afflictioner.Sheet.NotAffliction")}}
+        </select>
+      </div>
+    </div>
+
+    {{#if isAffliction}}
+      <div class="form-group input-select">
+        <label for="{{appId}}-pfa-dc">{{localize "PF1Afflictioner.Sheet.Save"}}</label>
+        <div class="form-fields">
+          <input id="{{appId}}-pfa-dc" class="pfa-short" type="number" name="{{path}}.save.dc" value="{{def.save.dc}}" min="0" step="1"
+            aria-label="{{labels.dc}}" title="{{labels.dc}}" placeholder="{{labels.dc}}" {{disabled disabled}}>
+          <select id="{{appId}}-pfa-save" name="{{path}}.save.type" {{disabled disabled}}>
+            {{selectOptions choices.saves selected=def.save.type}}
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="{{appId}}-pfa-onset">{{localize "PF1Afflictioner.Sheet.Onset"}}</label>
+        <div class="form-fields">
+          <input id="{{appId}}-pfa-onset" class="pfa-short formula" type="text" name="{{path}}.onset.formula" value="{{def.onset.formula}}" {{disabled disabled}}>
+          <select name="{{path}}.onset.unit" aria-label="{{localize "PF1Afflictioner.Sheet.Unit"}}" {{disabled disabled}}>
+            {{selectOptions choices.units selected=def.onset.unit}}
+          </select>
+        </div>
+      </div>
+
+      {{! Blank unit means a one-shot affliction }}
+      <div class="form-group">
+        <label for="{{appId}}-pfa-frequency">{{localize "PF1Afflictioner.Sheet.Frequency"}}</label>
+        <div class="form-fields">
+          {{#if hasFrequency}}
+            <input class="pfa-short" type="number" name="{{path}}.frequency.every" value="{{def.frequency.every}}" min="1" step="1"
+              aria-label="{{localize "PF1Afflictioner.Sheet.Frequency"}}" {{disabled disabled}}>
+          {{/if}}
+          <select id="{{appId}}-pfa-frequency" name="{{path}}.frequency.unit" {{disabled disabled}}>
+            {{selectOptions choices.units selected=def.frequency.unit blank=(localize "PF1Afflictioner.Sheet.OneShot")}}
+          </select>
+        </div>
+      </div>
+
+      {{#if hasFrequency}}
+        <div class="form-group">
+          <label for="{{appId}}-pfa-limit">{{localize "PF1Afflictioner.Sheet.Limit"}}</label>
+          <div class="form-fields">
+            <input id="{{appId}}-pfa-limit" class="pfa-short" type="number" name="{{path}}.frequency.duration" value="{{def.frequency.duration}}" min="1" step="1" {{disabled disabled}}>
+            <span class="pfa-unit">{{unitLabel}}</span>
+          </div>
+        </div>
+      {{/if}}
+
+      <div class="form-group">
+        <label for="{{appId}}-pfa-cure">{{localize "PF1Afflictioner.Sheet.Cure"}}</label>
+        <div class="form-fields">
+          <input id="{{appId}}-pfa-cure" class="pfa-short" type="number" name="{{path}}.cure.consecutive" value="{{def.cure.consecutive}}" min="1" step="1" {{disabled disabled}}>
+        </div>
+      </div>
+
+      <div class="form-group stacked">
+        <label for="{{appId}}-pfa-initial">{{localize "PF1Afflictioner.Sheet.InitialEffect"}}</label>
+        <textarea id="{{appId}}-pfa-initial" name="{{path}}.effect.initial" rows="2" {{disabled disabled}}>{{def.effect.initial}}</textarea>
+      </div>
+      <div class="form-group stacked">
+        <label for="{{appId}}-pfa-secondary">{{localize "PF1Afflictioner.Sheet.SecondaryEffect"}}</label>
+        <textarea id="{{appId}}-pfa-secondary" name="{{path}}.effect.secondary" rows="2" {{disabled disabled}}>{{def.effect.secondary}}</textarea>
+      </div>
+    {{/if}}
+  </div>
+</div>

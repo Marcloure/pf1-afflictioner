@@ -1,0 +1,48 @@
+{
+  "_id": "hrMiEesJvb5PDaR1",
+  "_key": "!items!hrMiEesJvb5PDaR1",
+  "name": "Mummy Rot",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Fortitude DC 16</p><p><strong>Onset</strong> 1 minute</p><p><strong>Effect</strong> 1d6 Con damage and 1d6 Cha damage</p><p><strong>Frequency</strong> 1/day</p><p><strong>Cure</strong> mummy rot can only be cured by successfully casting both <i>remove curse</i> and <i>remove disease</i> within 1 minute of each other.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "557"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": null,
+        "effect": {
+          "initial": "[[/r 1d6]] Con damage and [[/r 1d6]] Cha damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

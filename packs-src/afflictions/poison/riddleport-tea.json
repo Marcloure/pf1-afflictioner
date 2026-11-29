@@ -1,0 +1,41 @@
+{
+  "_id": "qDkb7dVK1BUe7VJm",
+  "_key": "!items!qDkb7dVK1BUe7VJm",
+  "name": "Riddleport tea",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 15</p><p><strong>Initial Effect</strong> <i>confusion</i> (as per the spell of the same name); <strong>Secondary Effect</strong> fatigue</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9401",
+        "pages": "21"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "@Condition[confused]{confusion} (as per the spell of the same name)",
+          "secondary": "@Condition[fatigued]{fatigue}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

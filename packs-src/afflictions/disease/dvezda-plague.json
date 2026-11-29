@@ -1,0 +1,50 @@
+{
+  "_id": "nnktHtDX4oVklOCi",
+  "_key": "!items!nnktHtDX4oVklOCi",
+  "name": "Dvezda Plague",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> ingested or inhaled; <strong>Fortitude Save</strong> DC 16</p><p><strong>Onset</strong> 1d4 days; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Con damage and 1 Dex damage</p><p><strong>Cure</strong> 2 consecutive saves</p><p>Days after contracting the virus, the victim becomes stricken with a high fever and begins sweating profusely. Later, the victim begins suffering from extreme tremors, followed by a thinning of the blood and bleeding from the tear ducts, nose, ears, and other orifices.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9069",
+        "pages": "71"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 16
+        },
+        "onset": {
+          "formula": "1d4",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Con damage and 1 Dex damage",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "Hz0bMPrlPRuY0Dzg",
+  "_key": "!items!Hz0bMPrlPRuY0Dzg",
+  "name": "Chillbane Fever",
+  "type": "buff",
+  "img": "icons/magic/death/blood-corruption-vomit-red.webp",
+  "folder": "gjWoToUXvBKswivn",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> inhaled, injury; <strong>Fortitude Save</strong> DC 17</p><p><strong>Onset</strong> 1 day; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d4 Con damage and target is sickened and fatigued</p><p><strong>Cure</strong> 2 consecutive saves</p><p>Not to be confused with the far more potent earlier strain that swept across Bleakmarch during the reign of Queen Velikas, this infectious disease is characterized by the sufferer’s constant shaking, as though he were unable to get warm. The khala dragon (see page 59) is one known carrier of the illness, though many other forms of exposure are possible.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9253",
+        "pages": "48"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "disease",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Con damage and target is @Condition[sickened]{sickened} and @Condition[fatigued]{fatigued}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

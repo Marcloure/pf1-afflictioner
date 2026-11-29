@@ -1,0 +1,47 @@
+{
+  "_id": "Hu1s9S0Drzc3M4ny",
+  "_key": "!items!Hu1s9S0Drzc3M4ny",
+  "name": "Bloodbrain Venom",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 17</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> 1d6 Str damage and scented for 10 minutes; <strong>Secondary Effect</strong> 1d3 Str damage</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>The morlock creepers brew a potent and fragrant poison harvested from the bright red sap of brainshaped mushrooms that flourish in the lower caverns. Creatures struck by the poisoned darts are marked with a pungent fungal aroma for 10 minutes, even if they succeed at their Fortitude save. The scent is particularly potent to morlocks, allowing them to detect creatures tainted by it with their scent ability at a range of 100 feet even in the still air of the caves. The smell can be scrubbed off as a full round action with an alkalai substance, such as milk or soap.</p><p>One dose of bloodbrain venom costs 400 gp.</p>"
+    },
+    "sources": [
+      {
+        "title": "Ironfang Invasion #4: Siege of Stone",
+        "pages": "16"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "[[/r 1d6]] Str damage and scented for 10 minutes",
+          "secondary": "[[/r 1d3]] Str damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

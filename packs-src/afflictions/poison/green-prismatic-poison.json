@@ -1,0 +1,47 @@
+{
+  "_id": "PRFvS8OuP1TMS8Lb",
+  "_key": "!items!PRFvS8OuP1TMS8Lb",
+  "name": "Green Prismatic Poison",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> spell; <strong>Save</strong> Fortitude DC varies by spell</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> death; <strong>Secondary Effect</strong> 1 Con damage</p><p><strong>Cure</strong> 2 consecutive saves. See <i>prismatic sphere</i>, <i>prismatic spray</i>, or <i>prismatic wall</i> for more details.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1110",
+        "pages": "559"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": null
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "death",
+          "secondary": "1 Con damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

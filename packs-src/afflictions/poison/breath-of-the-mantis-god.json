@@ -1,0 +1,51 @@
+{
+  "_id": "CCB9d271v8zO0wfU",
+  "_key": "!items!CCB9d271v8zO0wfU",
+  "name": "Breath of the mantis god",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 21</p><p><strong>Frequency</strong> 1/minute for 6 minutes</p><p><strong>Initial Effect</strong> 1d4 bleed; see text; <strong>Secondary Effect</strong> 1d3 Con damage</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>The Red Mantis exist in a world rife with healing magic and all manner of supernatural ways to dodge death. With the society’s reputation based on its ability to bring death to any contracted target, what good would it be if a kindly cleric or wealthy relative paid for a victim to be brought back to life? As a matter of professional pride (as well as religious fervor), the Red Mantis go to great lengths to ensure that their victims remain in the grave once they are placed there. Breath of the mantis god is just one tool they’ve crafted to assure such ends.</p><p>This toxin is made only by Red Mantis assassins to ensure a target’s death, and the Red Mantis often task initiates with administering it to victims before their assassination. Once an affected creature fails its saving throw against this poison’s initial effect, if the creature dies before this poison is cured or runs its course, any spellcaster who attempts to raise the creature from the dead must first succeed at a caster level check (DC = 10 + the dead creature’s total Hit Dice), otherwise the spell fails.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1138",
+        "pages": "158"
+      },
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 21
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] bleed; see text",
+          "secondary": "[[/r 1d3]] Con damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

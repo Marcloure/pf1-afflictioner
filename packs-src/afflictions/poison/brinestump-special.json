@@ -1,0 +1,46 @@
+{
+  "_id": "klFrWcyCxzxRcfZ6",
+  "_key": "!items!klFrWcyCxzxRcfZ6",
+  "name": "Brinestump special",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> 1 round</p><p><strong>Effect</strong> nauseated for 5 rounds</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>Invented as part of a series of dares between feuding goblin camps, this noxious brew fermented from a slurry of swamp flora is a favored concoction of the Licktoad tribe. The potent intoxicant is popular among goblinoids (who are immune to its nauseating effect), but all other races that partake of this frothy drink are wracked with nausea.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9456",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": null,
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[nauseated;duration=5r]{nauseated for 5 rounds}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

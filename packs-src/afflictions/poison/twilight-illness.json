@@ -1,0 +1,47 @@
+{
+  "_id": "BNvaSot453JU97Vv",
+  "_key": "!items!BNvaSot453JU97Vv",
+  "name": "Twilight illness",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 750 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 19</p><p><strong>Onset</strong> eating food; <strong>Frequency</strong> 1/hour for 8 hours</p><p><strong>Effect</strong> nauseated for 1 hour and then sickened for 1 day</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This poison is used by Twilight Talons to render targets too ill to work for a day—long enough to impersonate them.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 19
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "hour",
+          "limit": 8
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[nauseated;duration=1h]{nauseated for 1 hour} and then @Condition[sickened;duration=24h]{sickened for 1 day}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "UvX2O13kgf7h39xL",
+  "_key": "!items!UvX2O13kgf7h39xL",
+  "name": "Blackfinder's silence",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 400 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> injury; <strong>Save</strong> Fortitude DC 14</p><p><strong>Frequency</strong> 1/round for 4 rounds</p><p><strong>Effect</strong> unable to speak (even to cast spells) for 1 round</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This poison is typically used by cultists of Norgorber to silence those who might tell secrets they want kept.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "unable to speak (even to cast spells) for 1 round",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

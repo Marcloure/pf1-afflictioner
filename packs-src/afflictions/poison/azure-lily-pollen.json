@@ -1,0 +1,47 @@
+{
+  "_id": "D2O7mqdvvh7GACBL",
+  "_key": "!items!D2O7mqdvvh7GACBL",
+  "name": "Azure lily pollen",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 15</p><p><strong>Frequency</strong> 1/minute for 2 minutes</p><p><strong>Initial Effect</strong> nauseated 1 minute; <strong>Secondary Effect</strong> paralyzed 2d4 hours</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1123",
+        "pages": "111"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[nauseated;duration=1m]{nauseated 1 minute}",
+          "secondary": "@Condition[paralyzed;duration=(2d4)*600]{paralyzed 2d4 hours}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

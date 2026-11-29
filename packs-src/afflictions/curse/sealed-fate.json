@@ -1,0 +1,41 @@
+{
+  "_id": "EMOM8Z0cT5uNnBPD",
+  "_key": "!items!EMOM8Z0cT5uNnBPD",
+  "name": "Sealed Fate",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 23</p><p><strong>Effect</strong> The target is doomed to die in an appointed fashion (this curse can also be an unintended consequence of an attempt to prevent the target’s death by other means). The victim gains a +4 luck bonus on Constitution checks to stabilize when dying as long as she is not suffering from injuries tied to the named cause of death. Whenever the target is damaged by the named cause of death, fails a save against that cause of death, or otherwise fails to withstand the named cause of death in a way that doesn’t involve damage or saving throws (for instance, failing a Constitution check against suffocation), she must attempt a Fortitude save against this curse. If she fails, she dies instantly; if she succeeds, she is staggered for 1 round.</p><p><strong>Cure</strong> Sealed fate can be removed only by <i>miracle</i> or <i>wish</i>.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "139"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 23
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The target is doomed to die in an appointed fashion (this curse can also be an unintended consequence of an attempt to prevent the target’s death by other means). The victim gains a +4 luck bonus on Constitution checks to stabilize when dying as long as she is not suffering from injuries tied to the named cause of death. Whenever the target is damaged by the named cause of death, fails a save against that cause of death, or otherwise fails to withstand the named cause of death in a way that doesn’t involve damage or saving throws (for instance, failing a Constitution check against suffocation), she must attempt a Fortitude save against this curse. If she fails, she dies instantly; if she succeeds, she is @Condition[staggered;duration=1r]{staggered for 1 round}.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

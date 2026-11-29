@@ -1,0 +1,47 @@
+{
+  "_id": "5oKtxqV3QYtEPoym",
+  "_key": "!items!5oKtxqV3QYtEPoym",
+  "name": "Confabulation powder",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 80 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 18</p><p><strong>Frequency</strong> 1/minute for 2 minutes</p><p><strong>Initial Effect</strong> staggered for 1 minute; <strong>Secondary Effect</strong> If already staggered, stunned, or unconscious, the victim becomes highly suggestible. If an event (whether true or false) is described to him, he unconsciously fabricates a detailed memory of the event, filling in any gaps in the description with his own best guesses. The confabulated memory can be disbelieved with a successful DC 18 Will save the first time it is recalled, but if the save fails, the victim treats it as completely genuine thereafter. All confabulated memories can be removed with a <i>restoration </i>or <i>heal </i>spell</p><p><strong>Cure</strong> 1 save</p><h3>Alchemical Recipe</h3><p><strong>Recipe</strong> (20 quicksilver + 15 cytillesh spores)/digestion; <strong>Craft</strong> DC 18</p><p><strong>Time</strong> 1 day; <strong>Tools</strong> heat source; <strong>Type</strong> poison</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9445",
+        "pages": "11"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 2
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[staggered;duration=1m]{staggered for 1 minute}",
+          "secondary": "If already @Condition[staggered]{staggered}, @Condition[stunned]{stunned}, or @Condition[unconscious]{unconscious}, the victim becomes highly suggestible. If an event (whether true or false) is described to him, he unconsciously fabricates a detailed memory of the event, filling in any gaps in the description with his own best guesses. The confabulated memory can be disbelieved with a successful DC 18 Will save the first time it is recalled, but if the save fails, the victim treats it as completely genuine thereafter. All confabulated memories can be removed with a restoration or heal spell"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

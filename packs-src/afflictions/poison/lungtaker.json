@@ -1,0 +1,47 @@
+{
+  "_id": "brB2srWDLxmxQ8bY",
+  "_key": "!items!brB2srWDLxmxQ8bY",
+  "name": "Lungtaker",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,200 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 17</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d6 Str; If this poison's accumulated Strength damage ever exceeds the victim's Strength score, the victim immediately begins to suffocate (<i>Core Rulebook</i> 445). A DC 17 Heal check (or any amount of magical healing) is enough to stop this suffocation before the victim dies.</p><p><strong>Cure</strong> 2 saves</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9248",
+        "pages": "45"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d6]] Str; If this poison's accumulated Strength damage ever exceeds the victim's Strength score, the victim immediately begins to suffocate (Core Rulebook 445). A DC 17 Heal check (or any amount of magical healing) is enough to stop this suffocation before the victim dies.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "xtGlDsEQ7zNIYplI",
+  "_key": "!items!xtGlDsEQ7zNIYplI",
+  "name": "Slaver's will",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 350 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 14</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/hour for 8 hours</p><p><strong>Effect</strong> 1 Wis damage, target must roll twice and take the lower result for all saving throws against mind-affecting effects until the Wis damage is healed</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This saccharine extract is made by drow and duergar taskmasters to help keep recalcitrant slaves in line. The poison clouds the minds of those who consume it, impairing victims’ critical thinking and making them more suggestible.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9479",
+        "pages": "31"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 14
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "hour",
+          "limit": 8
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "1 Wis damage, target must roll twice and take the lower result for all saving throws against mind-affecting effects until the Wis damage is healed",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

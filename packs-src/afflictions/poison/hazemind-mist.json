@@ -1,0 +1,50 @@
+{
+  "_id": "zadWAGo8tCEUqO9Y",
+  "_key": "!items!zadWAGo8tCEUqO9Y",
+  "name": "Hazemind mist",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 225 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 13</p><p><strong>Onset</strong> 1 round; <strong>Frequency</strong> 1/round for 10 rounds</p><p><strong>Effect</strong> The subject’s mind goes fuzzy, shifting its attitudes toward all other creatures one step closer to indifferent; DCs to influence the subject with Charisma, Diplomacy, Handle Animal, or Intimidate checks increase by 4</p><p><strong>Cure</strong> 1 save</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9454",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 13
+        },
+        "onset": {
+          "formula": "1",
+          "unit": "round"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 10
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "The subject’s mind goes fuzzy, shifting its attitudes toward all other creatures one step closer to indifferent; DCs to influence the subject with Charisma, Diplomacy, Handle Animal, or Intimidate checks increase by 4",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "OoDly2Gb77mKSvXM",
+  "_key": "!items!OoDly2Gb77mKSvXM",
+  "name": "Lethe water",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> N/A; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Willpower DC 16</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Effect</strong> 1d4 Int and Cha damage (cannot reduce a creature's Int or Cha below 1)</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>Creatures reduced below 3 Intelligence gain the fiendish creature simple template (<i>Pathfinder RPG Bestiary</i> 294) and a +4 enhancement bonus to Strength and Constitution; these effects vanish if a creature’s Intelligence score rises above 3.</p><p>Lethe water loses its magical potency 24 hours after being removed from the hot springs, but remains mildly poisonous thanks to its mineral content (treat as bloodroot, but ingested rather than injury; <i>Pathfinder RPG Core Rulebook</i> 558).</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9548",
+        "pages": "42"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "will",
+          "dc": 16
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d4]] Int and Cha damage (cannot reduce a creature's Int or Cha below 1)",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

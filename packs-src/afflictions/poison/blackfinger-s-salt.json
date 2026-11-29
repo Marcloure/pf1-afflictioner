@@ -1,0 +1,50 @@
+{
+  "_id": "5zMMLsH4C7SLfxhQ",
+  "_key": "!items!5zMMLsH4C7SLfxhQ",
+  "name": "Blackfinger's salt",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 300 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 17</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 6 minute</p><p><strong>Effect</strong> 1d2 Con and 1d3 bleed</p><p><strong>Cure</strong> 2 saves</p><h3>Description</h3><p>Blackfingers’s salt can easily be hidden in all foods and beverages, as it lacks color, odor, and, despite the name, flavor. Soon after consuming this dastardly poison, a creature develops painful, bleeding ulcers throughout its stomach and esophagus. Followers of Norgorber originally developed the salt to mimic targets suffering a medical emergency and thus avoid suspicion of poisoning.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9487",
+        "pages": "24"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Con and [[/r 1d3]] bleed",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

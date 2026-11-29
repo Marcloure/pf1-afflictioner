@@ -1,0 +1,41 @@
+{
+  "_id": "xACo299XLimxnOI0",
+  "_key": "!items!xACo299XLimxnOI0",
+  "name": "Hunt of the Ankou",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> curse; <strong>Save</strong> Will DC 22</p><p><strong>Effect</strong> The victim is hunted by an ankou as described in hunt of the bogeyman.</p><p><strong>Cure</strong> Only a <i>miracle</i> or <i>wish</i> can free the victim.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "138"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 22
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The victim is hunted by an ankou as described in hunt of the bogeyman.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

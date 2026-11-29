@@ -1,0 +1,41 @@
+{
+  "_id": "lPOBLJtgbpUlwBbU",
+  "_key": "!items!lPOBLJtgbpUlwBbU",
+  "name": "Cursed Earth",
+  "type": "buff",
+  "img": "icons/magic/perception/eye-ringed-glow-angry-red.webp",
+  "folder": "fuHUfHzjRaSP7fJ6",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Type</strong> regional curse; <strong>Save</strong> Will DC 23</p><p><strong>Effect</strong> The area is cursed with famine, living death, or plague, as described in <i>cursed earth</i>.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1135",
+        "pages": "143"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "curse",
+        "save": {
+          "type": "will",
+          "dc": 23
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": null,
+        "effect": {
+          "initial": "The area is cursed with famine, living death, or plague, as described in cursed earth.",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

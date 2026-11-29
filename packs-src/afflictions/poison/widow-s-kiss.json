@@ -1,0 +1,50 @@
+{
+  "_id": "PC4kDy9Fko6JIXOf",
+  "_key": "!items!PC4kDy9Fko6JIXOf",
+  "name": "Widow's kiss",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 7,000 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 24</p><p><strong>Onset</strong> 1d4 days; <strong>Frequency</strong> 1/day</p><p><strong>Effect</strong> 1d3 Con, see text</p><p><strong>Cure</strong> 3 saves</p><h3>Description</h3><p>Developed by the spiderlike jorogumos (<i>Pathfinder RPG Bestiary 3</i> 156), widow’s kiss is distilled from the monsters’ natural venom and infused with minuscule spider eggs. Creatures injected with the toxin experience headaches and cold sweats, after which the eggs begin to hatch and infest the host’s bloodstream, slowly eating the body from within. If controlled or enticed, the swarm of spiders can take direct control of its host’s body, rendering hosts susceptible to effects that control or influence vermin, including a jorogumo’s spider empathy ability.</p><p>The effects of widow’s kiss can be removed a combination of <i>cure disease</i> and <i>neutralize poison</i>. If a creature is slain by the poison’s Constitution damage, a spider swarm (<i>Pathfinder RPG Bestiary</i> 258) erupts from the body 1d6 rounds later.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9464",
+        "pages": "22"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 24
+        },
+        "onset": {
+          "formula": "1d4",
+          "unit": "day"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "day",
+          "limit": null
+        },
+        "cure": {
+          "consecutive": 3
+        },
+        "effect": {
+          "initial": "[[/r 1d3]] Con, see text",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

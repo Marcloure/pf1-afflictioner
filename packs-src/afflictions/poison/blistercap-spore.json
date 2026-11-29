@@ -1,0 +1,47 @@
+{
+  "_id": "zmPbfsuRX4D2cDzu",
+  "_key": "!items!zmPbfsuRX4D2cDzu",
+  "name": "Blistercap spore",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,125 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 20</p><p><strong>Frequency</strong> 1/round for 6 rounds</p><p><strong>Initial Effect</strong> 1d2 Dex drain and 1 Con drain; <strong>Secondary Effect</strong> sickened for 1 minute</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>Found in remote regions deep underground, the blistercap takes its name from the blisters on the bruise-colored cap atop its stem, which weep a toxic yellow fluid. The spores it produces often contribute to the dangers of underground exploration.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1140",
+        "pages": "143"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 20
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "round",
+          "limit": 6
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "[[/r 1d2]] Dex drain and 1 Con drain",
+          "secondary": "@Condition[sickened;duration=1m]{sickened for 1 minute}"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

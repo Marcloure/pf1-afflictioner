@@ -1,0 +1,47 @@
+{
+  "_id": "xdUHPLuLGJQfA3BX",
+  "_key": "!items!xdUHPLuLGJQfA3BX",
+  "name": "Marvelous fear gas",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 150 gp; <strong>Weight</strong> 1/2 lb.</p><p><strong>Type</strong> inhaled; <strong>Save</strong> Fortitude DC 17</p><p><strong>Onset</strong> injury or affected by any fear condition or effect; <strong>Frequency</strong> 1/minute for 4 minutes</p><p><strong>Initial Effect</strong> shaken for 10 minutes (this can't produce a more severe fear effect); <strong>Secondary Effect</strong> 1d2 Wisdom damage</p><p><strong>Cure</strong> 1 save</p><h3>Description</h3><p>This poison is the creation of the Guild of Wonders in Absalom, whose members hunt down and intimidate their enemies.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO9292",
+        "pages": "50"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 17
+        },
+        "onset": null,
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 4
+        },
+        "cure": {
+          "consecutive": 1
+        },
+        "effect": {
+          "initial": "@Condition[shaken;duration=10m]{shaken for 10 minutes} (this can't produce a more severe fear effect)",
+          "secondary": "[[/r 1d2]] Wisdom damage"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

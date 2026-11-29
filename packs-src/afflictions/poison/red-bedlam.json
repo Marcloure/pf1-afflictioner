@@ -1,0 +1,54 @@
+{
+  "_id": "TKRSFnY9ulUAQM1s",
+  "_key": "!items!TKRSFnY9ulUAQM1s",
+  "name": "Red bedlam",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 1,200 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> ingested; <strong>Save</strong> Fortitude DC 15</p><p><strong>Onset</strong> 10 minutes; <strong>Frequency</strong> 1/minute for 10 minutes</p><p><strong>Effect</strong> confusion</p><p><strong>Cure</strong> 2 consecutive saves</p><h3>Description</h3><p>Named for the scab-red mushrooms from which it is made, this potent hallucinogen is brewed by evil druids and witches in remote regions in order to enhance the savagery of their seasonal revels. Some use this poison to debilitate their victims for ritual sacrifice.</p>"
+    },
+    "sources": [
+      {
+        "id": "PZO1140",
+        "pages": "145"
+      },
+      {
+        "id": "PZO9456",
+        "pages": "20"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 15
+        },
+        "onset": {
+          "formula": "10",
+          "unit": "minute"
+        },
+        "frequency": {
+          "every": 1,
+          "unit": "minute",
+          "limit": 10
+        },
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "@Condition[confused]{confusion}",
+          "secondary": ""
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}

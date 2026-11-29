@@ -1,0 +1,43 @@
+{
+  "_id": "0n1dEg89NEHV6na1",
+  "_key": "!items!0n1dEg89NEHV6na1",
+  "name": "Shamweed",
+  "type": "buff",
+  "img": "icons/magic/death/skull-poison-green.webp",
+  "folder": "6KLj6AgGRGmzO5vz",
+  "system": {
+    "subType": "temp",
+    "description": {
+      "value": "<p><strong>Price</strong> 6,500 gp; <strong>Weight</strong> —</p><p><strong>Type</strong> contact; <strong>Save</strong> Fortitude DC 18</p><p><strong>Onset</strong> immediate and 1 week, see effect; <strong>Frequency</strong> varies, see effect</p><p><strong>Initial Effect</strong> +1 Con/day for 1 week; <strong>Secondary Effect</strong> all Con gained from initial effect removed, 1d6 Con damage/day for 7 days</p><p><strong>Cure</strong> 2 consecutive saves</p>"
+    },
+    "sources": [
+      {
+        "title": "Guide to the River Kingdoms",
+        "pages": "14"
+      }
+    ]
+  },
+  "flags": {
+    "pf1-afflictioner": {
+      "definition": {
+        "kind": "poison",
+        "save": {
+          "type": "fort",
+          "dc": 18
+        },
+        "onset": null,
+        "frequency": null,
+        "cure": {
+          "consecutive": 2
+        },
+        "effect": {
+          "initial": "+1 Con/day for 1 week",
+          "secondary": "all Con gained from initial effect removed, [[/r 1d6]] Con damage/day for 7 days"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351"
+  }
+}
