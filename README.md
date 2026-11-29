@@ -1,13 +1,12 @@
 # PF1 Afflictioner
 
-A Foundry VTT v13 module for the Pathfinder 1e system (PF1e 11.x) that tracks **poisons, diseases and curses** on actors, displays frequency reminders and handles stacking rules.
+A Foundry VTT v13 module for the Pathfinder 1e system (PF1e 11.x) that posts chat reminders for **poisons, diseases and curses** as world time passes.
 
 ## Features
 
-- Apply a poison, disease or curse to an actor as an affliction.
-- Supports onset delay, periodic saves, maximum duration, and cure by consecutive saves.
-- Poison dose stacking (+2 DC, +½ duration).
-- Chat cards with effect description for failed save (initial and repeated).
+- An **Affliction** section on buff items: type, save, onset, frequency, maximum duration, cure and effects.
+- When an affliction buff is active on an actor, chat cards are posted as world time advances: when it is contracted, when each saving throw is due (with DC and effect text), and when it runs its course.
+- Rolling saves, applying effects and removing a cured affliction are left to the GM.
 - An **Afflictions** compendium with poisons, diseases and curses found in Archive of Nethys for Pathfinder 1e.
 
 ## Installation

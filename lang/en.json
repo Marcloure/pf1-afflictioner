@@ -31,6 +31,25 @@
       "hour": "Hours",
       "day": "Days",
       "week": "Weeks"
+    },
+    "Card": {
+      "Contracted": "Contracted.",
+      "ContractedOnset": "Contracted. Onset in {duration}.",
+      "SaveDue": "Saving throw due.",
+      "SavesDue": "{count} saving throws due.",
+      "SaveNumber": "Save {number}.",
+      "SaveNumberOf": "Save {number} of {total}.",
+      "DC": "DC {dc}",
+      "Cure": "Cured by {count} consecutive successful saves.",
+      "NextSave": "Next save in {duration}.",
+      "Expired": "The affliction has run its course."
+    },
+    "Duration": {
+      "round": { "one": "1 round", "other": "{n} rounds" },
+      "minute": { "one": "1 minute", "other": "{n} minutes" },
+      "hour": { "one": "1 hour", "other": "{n} hours" },
+      "day": { "one": "1 day", "other": "{n} days" },
+      "week": { "one": "1 week", "other": "{n} weeks" }
     }
   }
 }

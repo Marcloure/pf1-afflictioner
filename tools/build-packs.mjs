@@ -1,9 +1,3 @@
-/**
- * Compile packs-src/<pack>/**.json into Foundry LevelDB compendia at packs/<pack>.
- *
- * Usage: node tools/build-packs.mjs
- */
-
 import { readdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

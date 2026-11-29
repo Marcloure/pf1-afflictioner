@@ -1,13 +1,5 @@
-/**
- * Build compendium sources from downloaded Archives of Nethys affliction pages.
- *
- * Usage: node tools/import-aon.mjs <raw dir> <pf1 sources.mjs>
- *   <raw dir>          folder with curses.txt, diseases.txt, poisons.txt (entry URLs) and pages/*.html
- *   <pf1 sources.mjs>  the PF1e system's module/registry/sources.mjs, read as text to map Paizo product links to source ids
- *
- * Writes packs-src/afflictions/**.json (one file per document) and packs-src/REVIEW.md
- * listing entries whose stat block couldn't be fully parsed.
- */
+// Usage: node tools/import-aon.mjs <raw dir> <pf1 sources.mjs>
+// Writes packs-src/afflictions/**.json and packs-src/REVIEW.md.
 
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -103,11 +95,6 @@ for (const [kind, { list, folder, img }] of Object.entries(KINDS)) {
 writeReview(review);
 console.log(`Wrote ${count} afflictions to ${path.relative(ROOT, OUT)}; ${review.length} need review (packs-src/REVIEW.md).`);
 
-/* -------------------------------------------- */
-
-/**
- * Pull the name, stat-block fields, description HTML and sources out of an AoN entry page.
- */
 function parseEntry(page) {
   const block = /LabelName_0">([\s\S]*?)<\/span>\s*<\/td>/.exec(page)?.[1];
   if (!block) return null;
@@ -115,10 +102,9 @@ function parseEntry(page) {
   const name = capitalize(htmlToText(/<h1[^>]*>([\s\S]*?)<\/h1>/.exec(block)?.[1] ?? ""));
   if (!name) return null;
 
-  // The stat block comes first; extra sections ("Description", "Alchemical Recipe") follow under <h3> headings
   const [statBlock, ...sectionParts] = block.replace(/<h1[^>]*>[\s\S]*?<\/h1>/, "").split(/<h3[^>]*>/i);
 
-  // Lines are separated by <br>; a line holds one or more "<b>Label</b> value" pairs separated by ";"
+  // Each <br> line holds "<b>Label</b> value" pairs separated by ";"
   const fields = {};
   const sources = [];
   const statLines = [];
@@ -168,9 +154,6 @@ function parseEntry(page) {
   return { name, fields, description, sources };
 }
 
-/**
- * "<a href=…/products/btpy8tmc…><i>Ultimate Equipment pg. 111</i></a>, <a…>…</a>" → PF1e source entries
- */
 function parseSources(html) {
   const out = [];
   for (const [, href, label] of html.matchAll(/<a[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)) {
@@ -184,10 +167,6 @@ function parseSources(html) {
   return out;
 }
 
-/**
- * Map Paizo product codes (from the source registry URLs) to PF1e source ids, e.g. "btpy8tmc" → "PZO1123".
- * The registry file is only read as text.
- */
 function readSourceIds(file) {
   const text = readFileSync(file, "utf8");
   const map = new Map();
@@ -198,9 +177,6 @@ function readSourceIds(file) {
   return map;
 }
 
-/**
- * Map normalized source names to PF1e source ids, for registry entries without a product URL.
- */
 function readSourceNames(file) {
   const text = readFileSync(file, "utf8");
   const map = new Map();
@@ -218,16 +194,11 @@ function normalizeTitle(title) {
   return title.toLowerCase().replace(/&/g, " and ").replace(/[’']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 }
 
-/**
- * Adventure path issues by title, since the numbering differs: AoN's "Pathfinder #41: The Thousand Fangs Below"
- * is the registry's "Serpent's Skull #5: The Thousand Fangs Below". Both become "issue: the thousand fangs below".
- */
 function issueKey(title) {
   const m = /#\d+:\s*(.+)$/.exec(title);
   return m ? `issue: ${normalizeTitle(m[1])}` : null;
 }
 
-/** Keep basic formatting, drop links (keeping their text), attributes and stray markup */
 function cleanHtml(html) {
   return decodeEntities(
     html
@@ -262,10 +233,7 @@ function slug(s) {
   return s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
-/**
- * Stable 16-character id, so rebuilding doesn't change document ids.
- * The salt keeps the module's original id on purpose: changing it would give every compendium entry a new id.
- */
+// Keep the salt: changing it changes every compendium id.
 function makeId(key) {
   const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
   const bytes = createHash("sha256").update(`pf1-afflictions:${key}`).digest();

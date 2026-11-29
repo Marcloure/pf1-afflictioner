@@ -1,4 +1,3 @@
-/* Collapsible header, styled like the other sections of the buff sheet's Details tab */
 .pf1 .pf1-afflictioner-config .pfa-header {
   display: flex;
   align-items: center;
@@ -30,7 +29,6 @@
   display: none;
 }
 
-/* Fields line up on the left edge of the field column; short inputs share one width */
 .pf1 .pf1-afflictioner-config .form-group .form-fields {
   justify-content: flex-start;
 }
@@ -53,4 +51,31 @@
 .pf1 .pf1-afflictioner-config textarea {
   min-height: 3.5em;
   resize: vertical;
+}
+
+.pf1-afflictioner-card .pfa-card-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.pf1-afflictioner-card .pfa-card-header img {
+  flex: 0 0 36px;
+  border: none;
+}
+
+.pf1-afflictioner-card .pfa-card-header h3 {
+  margin: 0;
+  border: none;
+}
+
+.pf1-afflictioner-card .pfa-card-kind,
+.pf1-afflictioner-card .pfa-card-next {
+  font-size: var(--font-size-12, 12px);
+  opacity: 0.8;
+}
+
+.pf1-afflictioner-card p {
+  margin: 2px 0;
 }

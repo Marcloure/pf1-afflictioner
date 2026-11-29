@@ -5,12 +5,14 @@ import {
   normalizeDefinition,
   createState,
   advanceTime,
+  advanceReminders,
   savesDue,
   resolveSave,
   addDose,
   expiresAt,
   isSaveSuccess,
   toBuffDuration,
+  toDisplayDuration,
   describeStage,
   UNIT_SECONDS,
 } from "../src/logic.mjs";
@@ -400,5 +402,51 @@ describe("describeStage", () => {
   it("reports how it ended", () => {
     const cured = runSaves(wyvern, createState(wyvern, { now: 0 }).state, [true, true]).state;
     assert.equal(describeStage(wyvern, cured, 0).phase, "cured");
+  });
+});
+
+describe("advanceReminders", () => {
+  it("does nothing before a save is due", () => {
+    const { state } = createState(wyvern, { now: 0 });
+    assert.deepEqual(advanceReminders(wyvern, state, ROUND - 1).events, []);
+  });
+
+  it("reports each due save once", () => {
+    let { state } = createState(wyvern, { now: 0 });
+    let out = advanceReminders(wyvern, state, ROUND);
+    assert.deepEqual(out.events, [{ type: "save", first: 1, count: 1 }]);
+    state = out.state;
+    assert.deepEqual(advanceReminders(wyvern, state, ROUND).events, []);
+    out = advanceReminders(wyvern, state, 3 * ROUND);
+    assert.deepEqual(out.events, [{ type: "save", first: 2, count: 2 }]);
+    assert.equal(out.state.nextSaveAt, 4 * ROUND);
+  });
+
+  it("expires after the last save", () => {
+    const { state } = createState(wyvern, { now: 0 });
+    const out = advanceReminders(wyvern, state, 100 * ROUND);
+    assert.deepEqual(out.events, [{ type: "save", first: 1, count: 6 }, { type: "expired" }]);
+    assert.equal(out.state.ended, "expired");
+    assert.deepEqual(advanceReminders(wyvern, out.state, 200 * ROUND).events, []);
+  });
+
+  it("starts saves when the onset ends", () => {
+    const { state } = createState(filthFever, { now: 0, onsetSeconds: 2 * DAY });
+    assert.deepEqual(advanceReminders(filthFever, state, DAY).events, []);
+    assert.deepEqual(advanceReminders(filthFever, state, 2 * DAY).events, [{ type: "save", first: 1, count: 1 }]);
+  });
+
+  it("applies a one-shot effect when the onset ends", () => {
+    const { state } = createState(oilOfRestfulness, { now: 0, onsetSeconds: MINUTE });
+    const out = advanceReminders(oilOfRestfulness, state, MINUTE);
+    assert.deepEqual(out.events, [{ type: "effect", which: "initial" }, { type: "expired" }]);
+  });
+});
+
+describe("toDisplayDuration", () => {
+  it("uses the largest even unit", () => {
+    assert.deepEqual(toDisplayDuration(2 * DAY), { value: 2, unit: "day" });
+    assert.deepEqual(toDisplayDuration(90 * MINUTE), { value: 90, unit: "minute" });
+    assert.deepEqual(toDisplayDuration(10), { value: 2, unit: "round" });
   });
 });
